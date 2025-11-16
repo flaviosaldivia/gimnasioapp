@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="controllers.Pagina7Controller" alignment="CENTER" spacing="12">
+    <Label text="Ingrese a su cuenta" styleClass="main-title"/>
+    <TextField fx:id="tfUser" promptText="Nombre de usuario"/>
+    <PasswordField fx:id="pfPassword" promptText="Contraseña"/>
+    <HBox spacing="10"><Button text="Iniciar sesión" onAction="#onLogin"/><Button text="Volver" onAction="#onVolver"/></HBox>
+    <Hyperlink text="¿Has olvidado tu contraseña?" onAction="#onRecuperar"/>
+    <Label fx:id="lblInfo"/>
+</VBox>

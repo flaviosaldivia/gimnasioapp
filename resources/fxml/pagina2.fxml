@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="controllers.Pagina2Controller">
+    <top><HBox alignment="CENTER_RIGHT" styleClass="topbar"><Label fx:id="lblWelcome"/></HBox></top>
+    <center>
+        <VBox alignment="CENTER" spacing="20">
+            <Label text="Elige que tipo de usuario deseas registrar" styleClass="main-title"/>
+            <HBox spacing="30" alignment="CENTER">
+                <VBox spacing="10" styleClass="card" alignment="CENTER">
+                    <Label text="Entrenador" styleClass="card-title"/>
+                    <Label text="Registre un nuevo entrenador para tu gimnasio. Podrá gestionar clases y rutinas" wrapText="true"/>
+                    <Button fx:id="btnAgregarEntrenador" text="Agregar nuevo Entrenador" onAction="#onAgregarEntrenador"/>
+                </VBox>
+                <VBox spacing="10" styleClass="card" alignment="CENTER">
+                    <Label text="Socio" styleClass="card-title"/>
+                    <Label text="Inscribe a un nuevo socio. Asigna planes y clases personalizadas" wrapText="true"/>
+                    <Button fx:id="btnAgregarSocio" text="Agregar nuevo Socio" onAction="#onAgregarSocio"/>
+                </VBox>
+            </HBox>
+            <Button fx:id="btnVolver" text="Volver" onAction="#onVolver"/>
+        </VBox>
+    </center>
+</BorderPane>

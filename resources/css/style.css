@@ -1,0 +1,6 @@
+
+.root { -fx-font-family: 'Segoe UI', Roboto, Arial; -fx-background-color: #f4f7fb; }
+.topbar { -fx-padding: 12; -fx-background-color: rgba(0,0,0,0.15); -fx-text-fill: white; }
+.main-title { -fx-font-size: 22px; -fx-font-weight: bold; }
+.subtitle { -fx-font-size: 14px; -fx-opacity: 0.9; }
+.card { -fx-padding: 12; -fx-background-color: rgba(255,255,255,0.95); -fx-background-radius: 10; -fx-pref-width: 300; }
